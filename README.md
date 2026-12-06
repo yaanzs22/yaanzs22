@@ -1,19 +1,19 @@
-👨‍💻 Felipe Yan de Souza França
+Felipe Yan de Souza França
 
- 🐍 Estudante de ADS | Python Developer em formação
+Estudante de Analise e Desenvolvimento de Sistemas | Python Developer em formação
 
-Olá! Seja bem-vindo ao meu GitHub!
+Seja bem-vindo ao meu GitHub!
 
-Sou estudante de Análise e Desenvolvimento de Sistemas, apaixonado por tecnologia e desenvolvimento de software. Atualmente, estou focado em aprender Python, lógica de programação e desenvolvimento Backend.
+Sou estudante de Análise e Desenvolvimento de Sistemas, estou focado em aprender Python e lógica de programação 
 
-🚀 Sobre mim
+Sobre mim
 
-- 🎓 Estudante de Análise e Desenvolvimento de Sistemas.
-- 🐍 Estudando Python.
-- ⚙️ Interessado em desenvolvimento Backend e automação.
-- 📚 Desenvolvendo projetos práticos para aprimorar minhas habilidades.
+- Estudante de Análise e Desenvolvimento de Sistemas.
+- Estudando Python.
+- Interessado em desenvolvimento Backend e automação.
+- Desenvolvendo projetos práticos para aprimorar minhas habilidades.
 
-📖 Atualmente estudando
+Atualmente estudando
 
 - Lógica de programação
 - Variáveis e estruturas condicionais
@@ -22,14 +22,16 @@ Sou estudante de Análise e Desenvolvimento de Sistemas, apaixonado por tecnolog
 - Funções (`def`)
 - Python e desenvolvimento Backend
 
-💻 Projetos
+Projetos
 
 | Projeto          | Descrição                                         | Linguagem |
 | ---------------- | ------------------------------------------------- | --------- |
 | Sistema de Notas | Cadastro de alunos, cálculo de médias e aprovação | Python    |
 
-📫 Contato
+Contato
 
-- 💼 GitHub: [@yaanzs22](https://github.com/yaanzs22)
+- Linkedin: www.linkedin.com/in/felipeyan12
+
+
 
 
