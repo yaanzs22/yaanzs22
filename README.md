@@ -20,7 +20,7 @@ Atualmente estudando
 - Laços de repetição (`for` e `while`)
 - Listas e dicionários
 - Funções (`def`)
-- Python e desenvolvimento Backend
+- Python e Flask
 
 Projetos
 
